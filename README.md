@@ -1,3 +1,8 @@
+<img width="1919" height="1066" alt="Screenshot 2026-01-22 192644" src="https://github.com/user-attachments/assets/c1ba29c0-ca45-449f-a59a-195c0f8c59ff" />
+<img width="1919" height="1079" alt="Screenshot 2026-01-22 192636" src="https://github.com/user-attachments/assets/2245ce9a-93d1-4feb-bd50-c3c2dcd45885" />
+<img width="1919" height="1079" alt="Screenshot 2026-01-22 192624" src="https://github.com/user-attachments/assets/9e183f5b-70cd-444e-9923-0281ecb262c6" />
+<img width="1919" height="1079" alt="Screenshot 2026-01-22 192613" src="https://github.com/user-attachments/assets/03c889f0-07a1-4789-8f4a-7ff251ba9031" />
+<img width="1919" height="1079" alt="Screenshot 2026-01-22 192551" src="https://github.com/user-attachments/assets/5b4ff092-cd4d-4a5b-a8e4-acdaf6977126" />
 # Student Course Management Portal
 
 A responsive, frontend-only Single Page Application built with React that allows students to manage their course enrollments and provide feedback.
